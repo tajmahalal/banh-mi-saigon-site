@@ -38,6 +38,9 @@ window.SITE_MENU=[
   ["C1","Banh Uoc Cha Lua","Vietnamese Ham with Steamed Rice Noodle","10.5","Vietnamese ham, steamed rice noodle sheets, fried shallots, nuoc cham"],
   ["C2","Banh Uoc Ga","Grilled Chicken Steamed Rice Noodle","11","Grilled chicken, steamed rice noodle sheets, fried shallots, nuoc cham"]
  ]},
+ {id:"salad",g:"Salad",sub:"",items:[
+  ["","Goi Du Du Tom","Papaya Shrimp Salad","","Shrimp, shredded green papaya, greens, herbs, nuoc cham and chili sauce on the side"]
+ ]},
  {id:"soup",g:"Soup",sub:"",items:[
   ["","Hot and Sour Soup","Large $5.5 · Small $4.5","4.5","Tangy broth with tomato, pineapple, herbs and tofu"]
  ],pricePrefix:"from $"},

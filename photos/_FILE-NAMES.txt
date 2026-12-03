@@ -52,6 +52,9 @@ bun-chay.jpg      <- Bun Chay
 banh-uoc-cha-lua.jpg      <- Banh Uoc Cha Lua
 banh-uoc-ga.jpg      <- Banh Uoc Ga
 
+== Salad ==
+goi-du-du-tom.jpg      <- Goi Du Du Tom (Papaya Shrimp Salad)
+
 == Soup ==
 hot-and-sour-soup.jpg      <- Hot and Sour Soup
 

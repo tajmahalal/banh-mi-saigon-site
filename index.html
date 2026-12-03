@@ -327,7 +327,7 @@ function slugify(n){return n.toLowerCase().replace(/[()]/g,"").replace(/[^a-z0-9
           var card=el("article","dish");card.appendChild(photo(i[1]));
           var b=el("div","dbody");
           if(i[0])b.appendChild(el("span","dnum","#"+i[0]));
-          var t=el("div","dtop");t.appendChild(el("h4","dname",i[1]));t.appendChild(el("span","dprice",(s.pricePrefix||"$")+i[3]));b.appendChild(t);
+          var t=el("div","dtop");t.appendChild(el("h4","dname",i[1]));if(i[3])t.appendChild(el("span","dprice",(s.pricePrefix||"$")+i[3]));b.appendChild(t);
           if(i[2])b.appendChild(el("span","dalt",i[2]));
           var ing=el("p","ing");ing.appendChild(el("b",null,"Ingredients"));ing.appendChild(document.createTextNode(i[4]));b.appendChild(ing);
           card.appendChild(b);g.appendChild(card);
