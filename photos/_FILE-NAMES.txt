@@ -6,6 +6,7 @@ The site shows it on that dish automatically. Dishes without a picture show a le
 SPECIAL PICTURES
 hero.jpg             <- big picture on the Home page
 family-photo.jpg     <- family picture on the Our Story page
+jake.jpg             <- picture of Jake on the Our Story page (the dog on the logo)
 video-1.jpg, ...     <- optional video covers (set in content/videos.js)
 
 LOGO (keep these names exactly, all lowercase)
