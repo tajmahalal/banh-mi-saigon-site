@@ -55,9 +55,6 @@ banh-uoc-ga.jpg      <- Banh Uoc Ga
 == Salad ==
 goi-du-du-tom.jpg      <- Goi Du Du Tom (Papaya Shrimp Salad)
 
-== Soup ==
-hot-and-sour-soup.jpg      <- Hot and Sour Soup
-
 == Homemade Desserts ==
 che-dau-trang.jpg      <- Che Dau Trang
 xoi-nep-than.jpg      <- Xoi Nep Than

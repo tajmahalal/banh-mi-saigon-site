@@ -41,9 +41,6 @@ window.SITE_MENU=[
  {id:"salad",g:"Salad",sub:"",items:[
   ["","Goi Du Du Tom","Papaya Shrimp Salad","","Shrimp, shredded green papaya, greens, herbs, nuoc cham and chili sauce on the side"]
  ]},
- {id:"soup",g:"Soup",sub:"",items:[
-  ["","Hot and Sour Soup","Large $5.5 · Small $4.5","4.5","Tangy broth with tomato, pineapple, herbs and tofu"]
- ],pricePrefix:"from $"},
  {id:"drinks",g:"Drinks",sub:"",drinks:true,hot:[
   ["Coffee","越南咖啡","1.75","2.5"],["Milk Tea","奶茶","1.75","2.5"],["Salted Lemon","咸檸檬","1.75","2.5"]
  ],cold:[
