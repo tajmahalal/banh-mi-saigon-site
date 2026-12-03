@@ -8,6 +8,14 @@ hero.jpg             <- big picture on the Home page
 family-photo.jpg     <- family picture on the Our Story page
 video-1.jpg, ...     <- optional video covers (set in content/videos.js)
 
+LOGO (keep these names exactly, all lowercase)
+logo.png             <- black logo: top bar, and the Home picture until hero.jpg is added
+logo-cream.png       <- cream copy of the logo for the dark footer
+favicon.png          <- small icon in the browser tab (48 x 48)
+icon-180.png         <- icon when someone saves the site to their phone home screen
+share.png            <- picture shown when the site link is shared in a text or post (1200 x 630)
+If the logo changes, all five need remaking. Ask Claude to do it from the new logo.png.
+
 == Banh Mi ==
 banh-mi-saigon-heo-nuong.jpg      <- Banh Mi Saigon (Heo Nuong)
 banh-mi-ga-nuong.jpg      <- Banh Mi Ga Nuong

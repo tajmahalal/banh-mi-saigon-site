@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Banh Mi Saigon Bakery</title>
+<link rel="icon" type="image/png" href="photos/favicon.png">
+<link rel="apple-touch-icon" href="photos/icon-180.png">
+<meta name="theme-color" content="#FFB15A">
+<meta property="og:title" content="Banh Mi Saigon Bakery">
+<meta property="og:description" content="Fresh banh mi, made to order. 198 Grand St, Chinatown, New York.">
+<meta property="og:image" content="https://tajmahalal.github.io/banh-mi-saigon-site/photos/share.png">
+<meta property="og:url" content="https://tajmahalal.github.io/banh-mi-saigon-site/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
 <style>
@@ -30,7 +38,8 @@ a{color:var(--link)}
 
 header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--orange);margin-inline:-16px;padding-inline:16px}
 .bar .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding-block:10px}
-.brand{font:400 24px/1 var(--f-display);text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand{font:400 24px/1 var(--f-display);text-decoration:none;color:var(--ink);white-space:nowrap;display:flex;align-items:center;gap:10px}
+.brand img{height:46px;width:auto;flex:none}
 nav{display:flex;gap:2px;overflow-x:auto;flex:1;min-width:0;scrollbar-width:none}
 nav a{font:600 14px/1 var(--f-body);text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:99px;white-space:nowrap}
 nav a:hover{background:rgba(42,27,16,.12)}
@@ -44,7 +53,8 @@ nav a[aria-current="page"]{background:var(--peach);color:var(--ink)}
   .bar.open nav{display:flex}
   nav a{font-size:16px;padding:14px 16px;border-radius:12px;white-space:normal}
   .bar .wrap{flex-wrap:nowrap;gap:12px}
-  .bar .brand{font-size:clamp(14px,4.5vw,20px);min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .bar .brand{font-size:clamp(15px,4.8vw,20px);line-height:1.05;white-space:normal;min-width:0;gap:8px}
+  .brand img{height:38px}
   .navbtn{flex:none}
 }
 
@@ -68,6 +78,7 @@ section.tab{padding-block:40px 64px;scroll-margin-top:90px}
 .hero .cta-row{margin-top:26px}
 .heroart{background:var(--orange);border-radius:28px;aspect-ratio:1/1;max-width:100%;display:grid;place-items:center;position:relative;overflow:hidden}
 .heroart svg{width:70%;height:auto;color:var(--ink)}
+.heroart .herologo{height:80%;width:auto;max-width:80%;object-fit:contain}
 .heroart .tag{position:absolute;left:18px;bottom:18px;right:18px;font:500 12px/1.4 var(--f-mono);color:var(--ink)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:44px}
 .fact{background:var(--orange);color:var(--ink);border:none;border-radius:18px;padding:22px;display:grid;gap:8px;align-content:start;min-width:0}
@@ -149,7 +160,9 @@ section.tab{padding-block:40px 64px;scroll-margin-top:90px}
 .order .cta-row{margin-top:6px}
 .soon{font:500 12px/1.4 var(--f-mono);color:var(--ink)}
 
-footer{border-top:1px solid var(--rule);padding-block:22px 34px;font:500 12px/1.6 var(--f-mono);color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.fbrand{display:flex;align-items:center;gap:12px}
+.fbrand img{height:56px;width:auto}
+footer{align-items:center;border-top:1px solid var(--rule);padding-block:22px 34px;font:500 12px/1.6 var(--f-mono);color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
 @media (max-width:760px){.hero,.story{grid-template-columns:minmax(0,1fr)}.heroart{aspect-ratio:16/10}.brand{font-size:21px}}
 </style>
@@ -158,7 +171,7 @@ footer{border-top:1px solid var(--rule);padding-block:22px 34px;font:500 12px/1.
 <body>
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="#home">Banh Mi Saigon Bakery</a>
+    <a class="brand" href="#home"><img src="photos/logo.png" alt="" width="854" height="961"><span>Banh Mi Saigon Bakery</span></a>
     <button type="button" class="navbtn" id="navbtn" aria-expanded="false" aria-controls="nav">Home</button>
     <nav aria-label="Sections" id="nav">
       <a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#reviews">Reviews</a><a href="#order">Order</a>
@@ -176,9 +189,8 @@ footer{border-top:1px solid var(--rule);padding-block:22px 34px;font:500 12px/1.
       <p class="lede">Crisp baguettes, pickled carrot and daikon, fresh cilantro, and fillings for every appetite, from BBQ pork to tofu and seitan. Plus summer rolls, vermicelli bowls, homemade desserts and Vietnamese coffee.</p>
       <div class="cta-row"><a class="btn" href="#order">How to order</a><a class="btn alt" href="#menu">See the menu</a></div>
     </div>
-    <div class="heroart" aria-label="Photo placeholder">
-      <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 70c0-22 20-38 46-38s46 16 46 38c0 6-4 10-10 10H24c-6 0-10-4-10-10Z"/><path d="M22 86h76c0 8-6 14-14 14H36c-8 0-14-6-14-14Z"/><path d="M38 60c8-8 14-8 20 0M62 56c7-7 13-7 19 1"/></svg>
-      <span class="tag">Hero photo goes here</span>
+    <div class="heroart">
+      <img class="herologo" src="photos/logo.png" alt="Banh Mi Saigon Bakery logo" width="854" height="961">
     </div>
   </div>
 
@@ -244,7 +256,7 @@ footer{border-top:1px solid var(--rule);padding-block:22px 34px;font:500 12px/1.
 </section>
 
 </main>
-<div class="wrap"><footer><span>&copy; 2026 Banh Mi Saigon Bakery. All rights reserved.</span><span id="f-addr"></span></footer></div>
+<div class="wrap"><footer><span class="fbrand"><img src="photos/logo-cream.png" alt="" width="854" height="961">&copy; 2026 Banh Mi Saigon Bakery. All rights reserved.</span><span id="f-addr"></span></footer></div>
 
 <script src="content/settings.js"></script>
 <script src="content/keys.js"></script>
