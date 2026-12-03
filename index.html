@@ -274,14 +274,12 @@ footer{align-items:center;border-top:1px solid var(--rule);padding-block:22px 34
 <div class="wrap"><footer><span class="fbrand"><img src="photos/logo-cream.png" alt="" width="854" height="961">&copy; 2026 Banh Mi Saigon Bakery. All rights reserved.</span><span id="f-addr"></span></footer></div>
 
 <script src="content/settings.js"></script>
-<script src="content/keys.js"></script>
 <script src="content/menu.js"></script>
 <script src="content/story.js"></script>
 <script src="content/reviews.js"></script>
 <script>
 /* Content comes from the files in the content/ folder. Defaults below are used if a file is missing. */
-var CONFIG=window.SITE_SETTINGS||{address:"",phone:"",hours:"",hoursByDay:[],googleReviews:"",yelp:"",placeId:"",placesApiKey:""};
-CONFIG.placesApiKey=(window.SITE_KEYS&&window.SITE_KEYS.placesApiKey)||CONFIG.placesApiKey||"";
+var CONFIG=window.SITE_SETTINGS||{address:"",phone:"",hours:"",hoursByDay:[],googleReviews:"",yelp:"",placeId:""};
 var REVIEWS=window.SITE_REVIEWS||[];
 var MENU=window.SITE_MENU||[];
 var PICKS=window.SITE_PICKS||[];
@@ -352,7 +350,7 @@ function slugify(n){return n.toLowerCase().replace(/[()]/g,"").replace(/[^a-z0-9
   tryImage("photos/jake","Jake",function(im){var f=document.getElementById("jake-photo");f.innerHTML="";f.appendChild(im);});
   tryImage("photos/family-photo","The Banh Mi Saigon Bakery family",function(im){var f=document.getElementById("family");f.innerHTML="";f.appendChild(im);});
 
-  /* reviews: live from Google when a key is set (nothing is stored), otherwise the hand-pasted list */
+  /* reviews: live from Google through the Cloudflare Worker (the key never touches this page; nothing is stored) */
   var ro=document.getElementById("rev-out"),revLoaded=false;
   function fdate(d){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");if(!m)return d||"";return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2]-1]+" "+(+m[3])+", "+m[1];}
   function clip(t){t=(t||"").trim();if(t.length<=380)return t;return t.slice(0,380).replace(/\s+\S*$/,"")+"...";}
@@ -376,12 +374,12 @@ function slugify(n){return n.toLowerCase().replace(/[()]/g,"").replace(/[^a-z0-9
   function loadReviews(){
     if(revLoaded)return;revLoaded=true;
     var proxy=CONFIG.reviewsProxy||"";
-    if(!proxy&&(!CONFIG.placesApiKey||!CONFIG.placeId)){
+    if(!proxy){
       renderFallback("");
       return;
     }
     ro.innerHTML="";ro.appendChild(el("p","note","Loading reviews..."));
-    (proxy?fetch(proxy):fetch("https://places.googleapis.com/v1/places/"+encodeURIComponent(CONFIG.placeId)+"?languageCode=en",{headers:{"X-Goog-Api-Key":CONFIG.placesApiKey,"X-Goog-FieldMask":"reviews"}}))
+    fetch(proxy)
       .then(function(r){if(!r.ok)throw new Error(String(r.status));return r.json();})
       .then(function(d){
         var list=(d.reviews||[]).filter(function(r){return r.rating>=5;})
