@@ -35,8 +35,8 @@ window.SITE_MENU=[
   ["V7","Bun Chay","Vegetarian","13.5","Mushroom, wood ear, baby corn, tofu and seitan, rice vermicelli, lettuce, cucumber, pickles, peanuts"]
  ]},
  {id:"rice",g:"Rice Noodle",sub:"Steamed rice noodle sheets.",items:[
-  ["C1","Banh Uot Cha Lua","Vietnamese Ham with Steamed Rice Noodle","10.5","Vietnamese ham, steamed rice noodle sheets, fried shallots, nuoc cham"],
-  ["C2","Banh Uot Ga","Grilled Chicken Steamed Rice Noodle","11","Grilled chicken, steamed rice noodle sheets, fried shallots, nuoc cham"]
+  ["C1","Banh Uoc Cha Lua","Vietnamese Ham with Steamed Rice Noodle","10.5","Vietnamese ham, steamed rice noodle sheets, fried shallots, nuoc cham"],
+  ["C2","Banh Uoc Ga","Grilled Chicken Steamed Rice Noodle","11","Grilled chicken, steamed rice noodle sheets, fried shallots, nuoc cham"]
  ]},
  {id:"soup",g:"Soup",sub:"",items:[
   ["","Hot and Sour Soup","Large $5.5 · Small $4.5","4.5","Tangy broth with tomato, pineapple, herbs and tofu"]

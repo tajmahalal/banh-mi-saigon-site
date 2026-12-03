@@ -48,8 +48,8 @@ bun-tom-xao-xa.jpg      <- Bun Tom Xao Xa
 bun-chay.jpg      <- Bun Chay
 
 == Rice Noodle ==
-banh-uot-cha-lua.jpg      <- Banh Uot Cha Lua
-banh-uot-ga.jpg      <- Banh Uot Ga
+banh-uoc-cha-lua.jpg      <- Banh Uoc Cha Lua
+banh-uoc-ga.jpg      <- Banh Uoc Ga
 
 == Soup ==
 hot-and-sour-soup.jpg      <- Hot and Sour Soup
