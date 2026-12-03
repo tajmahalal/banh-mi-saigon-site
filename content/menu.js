@@ -4,15 +4,15 @@
 var BM_BASE="baguette, pickled carrot and daikon, cucumber, cilantro, jalapeno, mayo";
 window.SITE_MENU=[
  {id:"banhmi",g:"Banh Mi",sub:"Every sandwich comes on a fresh baguette with pickled carrot and daikon, cucumber and cilantro.",items:[
-  ["1","Banh Mi Saigon (Heo Nuong)","BBQ Pork","10.5","Grilled BBQ pork, "+BM_BASE],
+  ["1","Banh Mi Saigon (Nem Nuong)","BBQ Pork","10.5","Grilled BBQ pork, "+BM_BASE],
   ["2","Banh Mi Ga Nuong","Grilled Chicken","11","Grilled chicken, "+BM_BASE],
-  ["3","Banh Mi Tom Nuong","Grilled Shrimp","10.5","Grilled shrimp, "+BM_BASE],
-  ["4","Banh Mi Dac Biet","Vietnamese Ham and Pate","11","Vietnamese ham, pork pate, cold cuts, "+BM_BASE],
+  ["3","Banh Mi Ca Moi","Sardine","10.5","Sardines, "+BM_BASE],
+  ["4","Banh Mi Pate Cha","Vietnamese Ham and Pate","11","Vietnamese ham, pork pate, "+BM_BASE],
   ["5","Banh Mi Xiu Mai","Pork Meatball","11","Pork meatballs in tomato sauce, "+BM_BASE],
-  ["6","Banh Mi Chay","Vegetarian","10.5","Mushroom, wood ear, baby corn, tofu and seitan, "+BM_BASE],
-  ["7","Banh Mi Ga Chay","Vegetarian Chicken","10.5","Seasoned vegetarian chicken, "+BM_BASE],
-  ["8","Banh Mi Ca Ri Ga","Curry Chicken","11","Curry chicken, "+BM_BASE],
-  ["9","Banh Mi Dau Hu","Tofu","9","Tofu, "+BM_BASE],
+  ["6A","Banh Mi Ca Ri Ga Chay","Vegetarian Curry Chicken","10.5","Vegetarian curry chicken, "+BM_BASE],
+  ["6B","Banh Mi Rau Cai","Cold Mixed Vegetables","10.5","Cold mixed vegetables, "+BM_BASE],
+  ["8","Banh Mi Bo Xao Xa","Sauteed Beef with Lemongrass and Onion","11","Sauteed beef, lemongrass, onion, "+BM_BASE],
+  ["9","Banh Mi Ca Ri Ga","Curry Chicken","9","Curry chicken, "+BM_BASE],
   ["10","Banh Mi Thit Xao Xa","Sauteed Pork with Lemongrass and Onion","11","Sauteed pork, lemongrass, onion, "+BM_BASE],
   ["11","Banh Mi Bi","Shredded Pork Skin","10.5","Shredded pork skin, "+BM_BASE],
   ["12","Banh Mi Tom Xao Xa","Sauteed Shrimp with Lemongrass and Onion","11","Sauteed shrimp, lemongrass, onion, "+BM_BASE],
@@ -21,7 +21,7 @@ window.SITE_MENU=[
  {id:"rolls",g:"Summer Rolls",sub:"Fresh rice paper rolls with rice vermicelli, lettuce and herbs.",items:[
   ["R1","Goi Cuon","Shrimp Rolls","10.5","Shrimp, rice vermicelli, lettuce, mint, rice paper, peanut hoisin dipping sauce"],
   ["R2","Goi Nem Nuong Cuon","BBQ Pork Rolls","11","BBQ pork, rice vermicelli, lettuce, mint, rice paper, peanut hoisin dipping sauce"],
-  ["R3","Goi Bo Nuong Cuon","Grilled Beef Rolls","10.5","Grilled beef, rice vermicelli, lettuce, mint, rice paper, peanut hoisin dipping sauce"],
+  ["R3","Goi Ga Nuong Cuon","Grilled Chicken Rolls","10.5","Grilled chicken, rice vermicelli, lettuce, mint, rice paper, peanut hoisin dipping sauce"],
   ["R4","Bi Cuon","Shredded Pork Skin Rolls","11","Shredded pork skin, rice vermicelli, lettuce, mint, rice paper, dipping sauce"],
   ["R5","Goi Cuon Chay","Tofu Rolls","10.5","Tofu, rice vermicelli, lettuce, mint, rice paper, peanut hoisin dipping sauce"]
  ]},
@@ -60,4 +60,4 @@ window.SITE_MENU=[
   ["","Banh Da Lon","Pandan Mung Bean Layer Cake","3.75","Mung bean, pandan, coconut milk, tapioca. Small $3.75 · Large $8"]
  ]}
 ];
-window.SITE_PICKS=[["Banh Mi Saigon (Heo Nuong)","BBQ pork on a fresh baguette"],["Goi Cuon","Shrimp summer rolls"],["Vietnamese Coffee","Iced, strong and sweet"]];
+window.SITE_PICKS=[["Banh Mi Saigon (Nem Nuong)","BBQ pork on a fresh baguette"],["Goi Cuon","Shrimp summer rolls"],["Vietnamese Coffee","Iced, strong and sweet"]];

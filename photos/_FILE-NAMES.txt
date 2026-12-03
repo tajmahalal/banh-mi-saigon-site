@@ -17,15 +17,15 @@ share.png            <- picture shown when the site link is shared in a text or 
 If the logo changes, all five need remaking. Ask Claude to do it from the new logo.png.
 
 == Banh Mi ==
-banh-mi-saigon-heo-nuong.jpg      <- Banh Mi Saigon (Heo Nuong)
+banh-mi-saigon-nem-nuong.jpg      <- Banh Mi Saigon (Nem Nuong)
 banh-mi-ga-nuong.jpg      <- Banh Mi Ga Nuong
-banh-mi-tom-nuong.jpg      <- Banh Mi Tom Nuong
-banh-mi-dac-biet.jpg      <- Banh Mi Dac Biet
+banh-mi-ca-moi.jpg      <- Banh Mi Ca Moi
+banh-mi-pate-cha.jpg      <- Banh Mi Pate Cha
 banh-mi-xiu-mai.jpg      <- Banh Mi Xiu Mai
-banh-mi-chay.jpg      <- Banh Mi Chay
-banh-mi-ga-chay.jpg      <- Banh Mi Ga Chay
+banh-mi-ca-ri-ga-chay.jpg      <- Banh Mi Ca Ri Ga Chay
+banh-mi-rau-cai.jpg      <- Banh Mi Rau Cai
+banh-mi-bo-xao-xa.jpg      <- Banh Mi Bo Xao Xa
 banh-mi-ca-ri-ga.jpg      <- Banh Mi Ca Ri Ga
-banh-mi-dau-hu.jpg      <- Banh Mi Dau Hu
 banh-mi-thit-xao-xa.jpg      <- Banh Mi Thit Xao Xa
 banh-mi-bi.jpg      <- Banh Mi Bi
 banh-mi-tom-xao-xa.jpg      <- Banh Mi Tom Xao Xa
@@ -34,7 +34,7 @@ banh-mi-thit-nguoi.jpg      <- Banh Mi Thit Nguoi
 == Summer Rolls ==
 goi-cuon.jpg      <- Goi Cuon
 goi-nem-nuong-cuon.jpg      <- Goi Nem Nuong Cuon
-goi-bo-nuong-cuon.jpg      <- Goi Bo Nuong Cuon
+goi-ga-nuong-cuon.jpg      <- Goi Ga Nuong Cuon
 bi-cuon.jpg      <- Bi Cuon
 goi-cuon-chay.jpg      <- Goi Cuon Chay
 
