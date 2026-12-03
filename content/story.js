@@ -15,12 +15,18 @@ When Jake passed away, we were heartbroken. We wanted a way to keep him with us 
 `
   },
 
-  /* Part 2: the story of the restaurant (coming soon) */
+  /* Part 2: the story of the restaurant */
   family: {
-    eyebrow: "The restaurant",
-    headline: "How it all started.",
+    eyebrow: "Since 1990",
+    headline: "From 160 square feet to Grand Street.",
     text: `
-Our full story is coming soon.
+Our story starts with our mom. Growing up in Vietnam, she found her love of cooking early, learning in the kitchen from her mother and her aunt.
+
+When the family left Vietnam as refugees, they settled first in Canada. There, Mom worked in the restaurant run by her mother and aunts, and that is where she really sharpened her skills.
+
+Three years later, she moved to the United States with her parents to reunite with her grandmother. In 1990, the family opened the first Banh Mi Saigon in a tiny 160 square foot shop in the East Broadway Mall. The menu had exactly one item: the #1, our BBQ pork sandwich (Nem Nuong). It is still the first thing on our menu today.
+
+For about 15 years, a team of three or four ran that little shop. In 2005 we finally had room to grow, moving to 128 Mott Street, tucked into the back of a jewelry store. Five years after that, we moved to our home today at 198 Grand Street.
 `
   }
 };
